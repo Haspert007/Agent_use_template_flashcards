@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reiseziele</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="entry-card">
+    <h1>Reiseziele</h1>
+    <p>Trage einen Wohnort oder ein Reiseziel ein.</p>
+    <a class="map-link" href="map.html">Weltkarte öffnen</a>
+
+    <form id="city-form">
+      <label for="city-kind">Art des Ortes</label>
+      <select id="city-kind" name="city-kind">
+        <option value="home">Wohnort</option>
+        <option value="trip">Reiseziel</option>
+      </select>
+
+      <label for="city">Stadt</label>
+      <input id="city" name="city" type="text" placeholder="Stadt eingeben" required>
+
+      <label for="visit-month">Monat</label>
+      <select id="visit-month" name="visit-month">
+        <option value="">Monat auswählen</option>
+        <option value="1">Januar</option>
+        <option value="2">Februar</option>
+        <option value="3">März</option>
+        <option value="4">April</option>
+        <option value="5">Mai</option>
+        <option value="6">Juni</option>
+        <option value="7">Juli</option>
+        <option value="8">August</option>
+        <option value="9">September</option>
+        <option value="10">Oktober</option>
+        <option value="11">November</option>
+        <option value="12">Dezember</option>
+      </select>
+
+      <label for="visit-year">Jahr</label>
+      <input id="visit-year" name="visit-year" type="number" min="1" max="9999" placeholder="z. B. 2025">
+
+      <button type="submit">Stadt hinzufügen</button>
+      <p id="city-status" role="status"></p>
+    </form>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>

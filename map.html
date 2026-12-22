@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weltkarte</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.19.0/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="map-body">
+  <main class="map-page">
+    <header class="map-header">
+      <h1>Weltkarte</h1>
+      <a href="index.html">Zurück zur Eingabe</a>
+    </header>
+
+    <div id="map-status" class="map-status" role="status">Weltkarte wird geladen...</div>
+    <div id="map" class="map-canvas" aria-label="Interaktive Weltkarte"></div>
+    <p class="map-attribution">
+      Kartendaten: <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap-Mitwirkende</a>;
+      Kartenstil: <a href="https://openfreemap.org/">OpenFreeMap</a> / <a href="https://openmaptiles.org/">OpenMapTiles</a>
+    </p>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
